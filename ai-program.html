@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Automation & Agents Program | ASTC PTUT</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="program-body">
+
+    <!-- Background 3D Canvas Container -->
+    <div id="canvas-container"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo-container">
+            <h1 class="logo">ASTC</h1>
+            <span class="logo-sub">PTUT LAHORE</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#offerings">Programs</a></li>
+            <li><a href="index.html#about">About</a></li>
+        </ul>
+        <a href="login.html" class="btn-login">Login</a>
+    </nav>
+
+    <!-- Main Content Overlay -->
+    <main class="content-overlay program-content">
+        
+        <!-- Program Hero -->
+        <header class="program-hero">
+            <div class="kicker">Instructor-Led Certificate Program · Build-First</div>
+            <h1 class="program-title">AI Automation,<br>AI Agents &amp;<br><span class="highlight-blue">Vibe Coding</span></h1>
+            <p class="program-sub">A four-week, hands-on program where students don't watch — they build.</p>
+            
+            <div class="program-meta">
+                <div class="meta-item">
+                    <span class="meta-label">Institution</span>
+                    <strong>PTUT · B.S. Software Engineering</strong>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Instructor</span>
+                    <strong>Founder, axovion.io</strong>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Format</span>
+                    <strong>4 weeks · 5 sessions/wk · 90 min</strong>
+                </div>
+            </div>
+        </header>
+
+        <!-- At a Glance Grid -->
+        <section class="program-section">
+            <h2 class="section-title">The Program <span class="highlight-green">At a Glance</span></h2>
+            <div class="grid cols4">
+                <div class="card glass-card">
+                    <span class="num">FORMAT</span>
+                    <div class="h">4 weeks · 20 sessions</div>
+                    <div class="b">5 sessions a week, 90 minutes each — every session ends with something running.</div>
+                </div>
+                <div class="card glass-card">
+                    <span class="num">COHORT</span>
+                    <div class="h">3 students + class in charge</div>
+                    <div class="b">Senior fellows building together, learning alongside the instructor's own workflow.</div>
+                </div>
+                <div class="card glass-card">
+                    <span class="num">METHOD</span>
+                    <div class="h">Build-first</div>
+                    <div class="b">No lecture decks. Laptops open from minute one; theory comes out of the build.</div>
+                </div>
+                <div class="card glass-card">
+                    <span class="num">OUTCOME</span>
+                    <div class="h">A deployed capstone</div>
+                    <div class="b">An AI-powered LMS the cohort designs, builds, and ships — then demos for certification.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pedagogy & SDLC -->
+        <section class="program-section bg-darker">
+            <div class="split-layout">
+                <div class="split-text">
+                    <h2 class="section-title">How I Teach</h2>
+                    <ul class="clean-list">
+                        <li><strong>Build first, theory from the build.</strong> I open the platform and point at real features while students do the same.</li>
+                        <li><strong>AI-assisted generation.</strong> Ask Claude / GPT / Gemini for the workflow or code, paste it in, and debug what breaks.</li>
+                        <li><strong>A working build every session.</strong> No session ends on theory — each ends with something running.</li>
+                    </ul>
+                </div>
+                <div class="split-box glass-card">
+                    <h3 class="box-title highlight-red">The MD-File SDLC</h3>
+                    <p class="box-desc">An idea doesn't start with code — it starts by making an AI produce three files, then carrying them through a fixed pipeline.</p>
+                    <div class="flow-steps">
+                        <div class="step">50 questions</div>
+                        <div class="arr">&darr;</div>
+                        <div class="step">product_brief.md · rules.md</div>
+                        <div class="arr">&darr;</div>
+                        <div class="step">Google Stitch (UI) &rarr; Google AI Studio</div>
+                        <div class="arr">&darr;</div>
+                        <div class="step highlight-box">Antigravity + memory.md</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Capstone -->
+        <section class="program-section">
+            <h2 class="section-title">The <span class="highlight-blue">Capstone</span> Project</h2>
+            <p class="section-desc">One shared product, built across all four weeks. A fully deployed AI-powered LMS.</p>
+            <div class="grid cols3">
+                <div class="card glass-card tilt-card" data-tilt>
+                    <div class="h">Swipe-based attendance</div>
+                    <div class="b">A teacher marks attendance by swiping — growing directly out of Assignment 2.</div>
+                </div>
+                <div class="card glass-card tilt-card" data-tilt>
+                    <div class="h">Complete LMS module</div>
+                    <div class="b">Courses, content, students, and submissions in one unified backend system.</div>
+                </div>
+                <div class="card glass-card tilt-card" data-tilt>
+                    <div class="h">AI assignment checker</div>
+                    <div class="b">An agent that reads a submission, checks it against the rubric, validates it, and returns feedback.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curriculum -->
+        <section class="program-section">
+            <h2 class="section-title">Week-by-Week <span class="highlight-green">Curriculum</span></h2>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-week">Week 1</div>
+                    <div class="timeline-content glass-card">
+                        <h3>Foundations: n8n, Pomelli &amp; the SDLC</h3>
+                        <ul>
+                            <li><strong>S1:</strong> n8n from zero. Nodes, connections, first workflow.</li>
+                            <li><strong>S2:</strong> AI-generated workflows. Ask &rarr; paste JSON &rarr; debug.</li>
+                            <li><strong>S3:</strong> APIs &amp; endpoints. Auth &amp; methods.</li>
+                            <li><strong>S4:</strong> Pomelli. Content workflows.</li>
+                            <li><strong>S5:</strong> The MD-file SDLC end to end.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-week">Week 2</div>
+                    <div class="timeline-content glass-card">
+                        <h3>Advanced n8n: the capstone backend</h3>
+                        <ul>
+                            <li><strong>S6:</strong> Webhooks. Triggering workflows externally.</li>
+                            <li><strong>S7:</strong> REST patterns. Headers, query, body, pagination.</li>
+                            <li><strong>S8:</strong> Auth. API keys &amp; OAuth2 in Credentials.</li>
+                            <li><strong>S9:</strong> Error handling &amp; debugging. Catch, route, retry.</li>
+                            <li><strong>S10:</strong> Sub-workflows + transformation.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-week">Week 3</div>
+                    <div class="timeline-content glass-card">
+                        <h3>AI Agents Deep Dive: capstone intelligence</h3>
+                        <ul>
+                            <li><strong>S11:</strong> Agent anatomy. Tools, memory, planners.</li>
+                            <li><strong>S12:</strong> RAG. Retrieve then generate against the rubric.</li>
+                            <li><strong>S13:</strong> Memory. Remembering student history.</li>
+                            <li><strong>S14:</strong> Multi-agent + guardrails. Router + grader specialists.</li>
+                            <li><strong>S15:</strong> Evaluation + the checker build.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-week">Week 4</div>
+                    <div class="timeline-content glass-card">
+                        <h3>Ship to Production + Certification</h3>
+                        <ul>
+                            <li><strong>S16:</strong> Hosting &amp; env vars. Localhost to live URL.</li>
+                            <li><strong>S17:</strong> n8n self-host vs cloud + secrets.</li>
+                            <li><strong>S18:</strong> Security, rate limits, monitoring.</li>
+                            <li><strong>S19:</strong> Versioning + final integration (v1.0 tagged).</li>
+                            <li><strong>S20:</strong> Live demo + certification.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Rubric & Assessment -->
+        <section class="program-section">
+            <h2 class="section-title">Certification <span class="highlight-red">Rubric</span></h2>
+            <div class="rubric-table-wrapper glass-card">
+                <table class="rubric-table">
+                    <thead>
+                        <tr>
+                            <th>Criterion</th>
+                            <th>Weight</th>
+                            <th>What "certified" looks like</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Working capstone build</strong></td>
+                            <td class="highlight-blue">35%</td>
+                            <td>The end-to-end LMS runs live: swipe attendance + LMS + AI checker all function.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Debugging independence</strong></td>
+                            <td class="highlight-blue">25%</td>
+                            <td>Student finds and fixes failures without being walked through them.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>AI-agent quality</strong></td>
+                            <td class="highlight-blue">20%</td>
+                            <td>The checker/validator returns accurate, structured, useful feedback.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Production readiness</strong></td>
+                            <td class="highlight-blue">15%</td>
+                            <td>Deployed, authenticated, secrets in env vars, monitoring in place.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Live demo &amp; explanation</strong></td>
+                            <td class="highlight-blue">5%</td>
+                            <td>Student clearly explains what they built and how it works.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h2>ASTC <span class="logo-sub">PTUT</span></h2>
+                    <p>Innovation with Purpose, Excellence with Vision.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#offerings">Programs</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="login.html">Student Login</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p>📞 +92 42 9933 2438-39</p>
+                    <p>✉️ info@ptut.edu.pk</p>
+                    <p>📍 PTUT Lahore Campus</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Academic Support & Technical Center, PTUT. All Rights Reserved.</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Three.js Library for Background -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="login.js"></script> <!-- Reusing particle background for the program page for a cool immersive feel -->
+    <script>
+        // Copy the tilt logic here for the program page cards
+        const tiltCards = document.querySelectorAll('.tilt-card');
+        tiltCards.forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                const rotateX = ((y - centerY) / centerY) * -5; 
+                const rotateY = ((x - centerX) / centerX) * 5;
+                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`;
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = '';
+            });
+        });
+    </script>
+</body>
+</html>

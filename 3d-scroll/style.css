@@ -1,0 +1,77 @@
+:root {
+    --bg-color: #050505;
+    --text-primary: #ffffff;
+    --text-secondary: #aaaaaa;
+    --accent: #4f46e5;
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+#canvas-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.scroll-content {
+    position: relative;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.section {
+    height: 150vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 10vw;
+    pointer-events: none;
+}
+
+.content-block {
+    pointer-events: auto;
+    max-width: 400px;
+    background: rgba(10, 10, 10, 0.4);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 2rem;
+    border-radius: 16px;
+    transform: translateY(50px);
+    opacity: 0; /* Will be animated by GSAP */
+}
+
+.content-block h1, .content-block h2 {
+    font-size: 3rem;
+    margin: 0 0 1rem 0;
+    background: linear-gradient(135deg, #fff 0%, #aaa 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 1.1;
+}
+
+.content-block p {
+    font-size: 1.125rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.content-block.right {
+    align-self: flex-end;
+}
+
+.content-block.center {
+    align-self: center;
+    text-align: center;
+}

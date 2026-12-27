@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Scroll Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Import Map for Three.js -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <div id="canvas-container"></div>
+    <div class="scroll-content">
+        <section class="section" id="section-1">
+            <div class="content-block">
+                <h1>Discover Form</h1>
+                <p>Scroll to explore the dimensions of procedural geometry.</p>
+            </div>
+        </section>
+        <section class="section" id="section-2">
+            <div class="content-block right">
+                <h2>Dynamic Orbit</h2>
+                <p>The camera rig moves effortlessly around the subject from one clean setup.</p>
+            </div>
+        </section>
+        <section class="section" id="section-3">
+            <div class="content-block">
+                <h2>Reactive Details</h2>
+                <p>Hover over elements to see smooth material transitions that lerp back naturally.</p>
+            </div>
+        </section>
+        <section class="section" id="section-4">
+            <div class="content-block center">
+                <h2>Momentum</h2>
+                <p>Notice how scroll speed creates kinetic momentum, tilting the object before it settles.</p>
+            </div>
+        </section>
+    </div>
+    <script type="module" src="main.js"></script>
+</body>
+</html>

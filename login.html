@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | ASTC PTUT</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+    <!-- Background 3D Canvas Container for Login -->
+    <div id="login-canvas-container"></div>
+
+    <!-- Go Back Link -->
+    <a href="index.html" class="back-link">&larr; Back to Home</a>
+
+    <!-- Login Container -->
+    <div class="login-container">
+        <div class="login-glass-panel tilt-card" data-tilt>
+            <div class="login-header">
+                <h2>Welcome Back</h2>
+                <p>Login to access your ASTC dashboard.</p>
+            </div>
+            
+            <form class="login-form">
+                <div class="input-group">
+                    <label for="username">Username / Roll No.</label>
+                    <input type="text" id="username" placeholder="Enter your username" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+
+                <div class="form-actions">
+                    <label class="remember-me">
+                        <input type="checkbox">
+                        Remember me
+                    </label>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="btn-primary btn-full">Login to ASTC</button>
+            </form>
+            
+            <div class="login-footer">
+                <p>Don't have an account? <a href="#">Request Access</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <!-- Login Logic -->
+    <script src="login.js"></script>
+</body>
+</html>
